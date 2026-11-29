@@ -1,0 +1,14 @@
+mkdir -p labs/lab01-setup
+mkdir -p labs/lab02-ddl
+mkdir -p labs/lab03-dml-ingestion
+mkdir -p labs/lab04-select-where
+mkdir -p labs/lab05-aggregations
+mkdir -p labs/lab06-joins
+mkdir -p labs/lab07-subqueries-cte
+mkdir -p labs/lab08-dates-strings
+mkdir -p labs/lab09-window-functions
+mkdir -p labs/lab10-json-arrays
+mkdir -p labs/lab11-views-optimization
+mkdir -p labs/lab12-terraform-production
+mkdir -p datasets
+mkdir -p terraform

@@ -1,0 +1,11 @@
+cliente_id,nombre,email,pais,fecha_registro,activo,telefono,codigo_postal
+101,Laura García,laura.garcia@gmail.com,España,2023-01-15 10:30:00,true,+34600112233,28001
+102,Carlos Mendoza,carlos.mendoza@yahoo.es,España,2023-02-01 14:20:00,true,+34611223344,08001
+103,Sophie Martin,sophie.martin@wanadoo.fr,Francia,2023-02-10 09:15:00,true,+33612345678,75001
+104,Lukas Weber,lukas.weber@gmx.de,Alemania,2023-03-05 18:45:00,true,+49151234567,10115
+105,Elena Rossi,elena.rossi@libero.it,Italia,2023-03-20 12:00:00,false,+39320123456,00118
+106,Mateo Fernández,mateo.f@gmail.com,España,2023-04-12 16:30:00,true,+34622334455,41001
+107,Ana Silva,ana.silva@sapo.pt,Portugal,2023-05-01 11:10:00,true,+35191234567,1000-001
+108,David Johnson,david.j@outlook.com,Reino Unido,2023-05-18 20:00:00,true,+44791112345,SW1A
+109,Lucía Sánchez,lucia.sanchez@gmail.com,España,2023-06-02 08:30:00,false,+34633445566,46001
+110,Antoine Dupont,antoine.dupont@orange.fr,Francia,2023-06-15 15:40:00,true,+33623456789,69001

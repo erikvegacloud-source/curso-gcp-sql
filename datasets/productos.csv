@@ -1,0 +1,11 @@
+producto_id,nombre_producto,categoria,precio,coste,stock
+1,Portátil Pro 15,Tecnología,1299.99,850.00,45
+2,Ratón Inalámbrico Ergonomico,Tecnología,29.99,12.50,150
+3,Teclado Mecánico RGB,Tecnología,89.50,45.00,80
+4,Monitor 27 Pulgadas 4K,Tecnología,349.00,210.00,30
+5,Auriculares Cancelación Ruido,Tecnología,199.99,110.00,60
+6,Silla Ergonómica Oficina,Hogar,249.00,140.00,25
+7,Escritorio Elevable Eléctrico,Hogar,399.00,230.00,15
+8,Lámpara LED Escritorio,Hogar,34.90,15.00,100
+9,Botella Térmica Inox 1L,Deportes,19.95,7.00,200
+10,Esterilla Yoga Antideslizante,Deportes,24.50,9.50,90
